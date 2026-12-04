@@ -1,10 +1,10 @@
-- repo: chocolatey
-  binname: sonobuoy
-  visiblename: Sonobuoy
-  version: 0.55.1
+- repo: homebrew
+  srcname: sonobuoy
+  visiblename: sonobuoy
+  version: 0.57.5
   origversion: null
-  status: outdated
-  summary: Sonobuoy is a diagnostic tool to understand the state of a Kubernetes cluster
+  status: newest
+  summary: Kubernetes component that generates reports on cluster conformance
 - repo: aur
   srcname: sonobuoy
   binname: sonobuoy
@@ -17,6 +17,25 @@
     - nogweii@aur
   licenses:
     - Apache
+- repo: aur
+  srcname: sonobuoy-bin
+  binname: sonobuoy-bin
+  visiblename: sonobuoy-bin
+  version: 0.57.5
+  origversion: 0.57.5-1
+  status: newest
+  summary: A diagnostic tool that makes it easier to understand the state of a Kubernetes cluster by running a set of Kubernetes conformance tests in an accessible and non-destructive manner.
+  maintainers:
+    - analbeard@aur
+  licenses:
+    - Apache
+- repo: chocolatey
+  binname: sonobuoy
+  visiblename: Sonobuoy
+  version: 0.55.1
+  origversion: null
+  status: outdated
+  summary: Sonobuoy is a diagnostic tool to understand the state of a Kubernetes cluster
 - repo: nix_stable_24_05
   srcname: sonobuoy
   visiblename: sonobuoy
@@ -69,31 +88,25 @@
     - wilsonehusin@gmail.com
   licenses:
     - Apache-2.0
-- repo: homebrew
-  srcname: sonobuoy
-  visiblename: sonobuoy
-  version: 0.57.5
-  origversion: null
-  status: newest
-  summary: Kubernetes component that generates reports on cluster conformance
-- repo: aur
-  srcname: sonobuoy-bin
-  binname: sonobuoy-bin
-  visiblename: sonobuoy-bin
-  version: 0.57.5
-  origversion: 0.57.5-1
-  status: newest
-  summary: A diagnostic tool that makes it easier to understand the state of a Kubernetes cluster by running a set of Kubernetes conformance tests in an accessible and non-destructive manner.
-  maintainers:
-    - analbeard@aur
-  licenses:
-    - Apache
 - repo: nix_stable_26_05
   srcname: sonobuoy
   visiblename: sonobuoy
   version: 0.57.3
   origversion: null
   status: outdated
+  summary: Diagnostic tool that makes it easier to understand the state of a Kubernetes cluster
+  maintainers:
+    - m@cdagostino.io
+    - mail@saschagrunert.de
+    - wilsonehusin@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: sonobuoy
+  visiblename: sonobuoy
+  version: 0.57.5
+  origversion: null
+  status: newest
   summary: Diagnostic tool that makes it easier to understand the state of a Kubernetes cluster
   maintainers:
     - m@cdagostino.io
