@@ -14,13 +14,13 @@ x install sonobuoy
 
 ## Code insight
 
-Total: **37,426** lines of code across **402** files in the top 5 languages.
+Total: **37,461** lines of code across **404** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 23,798 | 4,310 | 3,425 | 164 |
 | Json | 6,931 | 0 | 0 | 50 |
-| Yaml | 2,660 | 5 | 16 | 146 |
+| Yaml | 2,702 | 5 | 16 | 148 |
 | Sass | 1,284 | 3 | 42 | 7 |
 | Svg | 803 | 8 | 0 | 35 |
 
@@ -42,53 +42,44 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.57.5` (2026-07-01)
-- **Last commit**: 2026-11-27
-- **Assets in release**: 10
+- **Latest**: `v0.57.6` (2026-12-04)
+- **Last commit**: 2026-12-04
+- **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 3,052 · **Forks**: 361 · **Open issues**: 1,043 · **Contributors**: 96
+- **Stars**: 3,051 · **Forks**: 361 · **Open issues**: 1,043 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 933 · **Open PRs**: 12 · **Closed issues**: 1017 · **Open issues**: 26 · **Commits**: 1275
+- **Releases**: 72 · **Merged PRs**: 935 · **Open PRs**: 10 · **Closed issues**: 1019 · **Open issues**: 24 · **Commits**: 1280
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 1 | 3 | 1 | 2 | 1 |
-| last60d | 2026-10-05 | 0 | 2 | 4 | 2 | 3 | 3 |
-| 90d | 2026-09-05 | 0 | 2 | 5 | 2 | 4 | 3 |
-| last180d | 2026-06-07 | 1 | 6 | 8 | 4 | 13 | 9 |
-| 360d | 2025-12-09 | 1 | 8 | 10 | 4 | 13 | 12 |
-| last720d | 2024-12-14 | 2 | 17 | 12 | 15 | 14 | 21 |
+| 30d | 2026-11-05 | 1 | 3 | 1 | 2 | 1 | 6 |
+| last60d | 2026-10-06 | 1 | 4 | 2 | 3 | 2 | 8 |
+| 90d | 2026-09-06 | 1 | 4 | 3 | 3 | 3 | 8 |
+| last180d | 2026-06-08 | 2 | 8 | 6 | 6 | 11 | 14 |
+| 360d | 2025-12-10 | 2 | 10 | 8 | 6 | 11 | 17 |
+| last720d | 2024-12-15 | 3 | 19 | 10 | 17 | 12 | 26 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [sonobuoy_0.57.5_checksums.txt](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.5/sonobuoy_0.57.5_checksums.txt) | 913 B | `other` |
-| [sonobuoy_0.57.5_darwin_amd64.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.5/sonobuoy_0.57.5_darwin_amd64.tar.gz) | 24.5 MiB | `native/darwin/x64` |
-| [sonobuoy_0.57.5_darwin_arm64.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.5/sonobuoy_0.57.5_darwin_arm64.tar.gz) | 23.5 MiB | `native/darwin/arm64` |
-| [sonobuoy_0.57.5_linux_386.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.5/sonobuoy_0.57.5_linux_386.tar.gz) | 23.3 MiB | `native/unknown` |
-| [sonobuoy_0.57.5_linux_amd64.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.5/sonobuoy_0.57.5_linux_amd64.tar.gz) | 24.3 MiB | `native/linux/x64` |
-| [sonobuoy_0.57.5_linux_arm64.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.5/sonobuoy_0.57.5_linux_arm64.tar.gz) | 22.8 MiB | `native/linux/arm64` |
-| [sonobuoy_0.57.5_linux_ppc64le.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.5/sonobuoy_0.57.5_linux_ppc64le.tar.gz) | 22.8 MiB | `native/unknown` |
-| [sonobuoy_0.57.5_linux_s390x.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.5/sonobuoy_0.57.5_linux_s390x.tar.gz) | 23.8 MiB | `native/unknown` |
-| [sonobuoy_0.57.5_windows_386.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.5/sonobuoy_0.57.5_windows_386.tar.gz) | 24.0 MiB | `native/win/x64` |
-| [sonobuoy_0.57.5_windows_amd64.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.5/sonobuoy_0.57.5_windows_amd64.tar.gz) | 24.6 MiB | `native/win/x64` |
-
-## Distribution status
-
-Reported by **14** distros on [repology.org](https://repology.org/project/sonobuoy). **5** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.57.5` | ✅ latest |
-| Nix unstable | `0.57.5` | ✅ latest |
-| openSUSE Tumbleweed | `0.57.5` | ✅ latest |
+| [sonobuoy_0.57.6_checksums.txt](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_checksums.txt) | 1016 B | `other` |
+| [sonobuoy_0.57.6_darwin_amd64.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_darwin_amd64.tar.gz) | 24.5 MiB | `native/darwin/x64` |
+| [sonobuoy_0.57.6_darwin_arm64.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_darwin_arm64.tar.gz) | 23.5 MiB | `native/darwin/arm64` |
+| [sonobuoy_0.57.6_linux_386.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_linux_386.tar.gz) | 23.4 MiB | `native/unknown` |
+| [sonobuoy_0.57.6_linux_amd64.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_linux_amd64.tar.gz) | 24.3 MiB | `native/linux/x64` |
+| [sonobuoy_0.57.6_linux_arm64.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_linux_arm64.tar.gz) | 22.8 MiB | `native/linux/arm64` |
+| [sonobuoy_0.57.6_linux_ppc64le.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_linux_ppc64le.tar.gz) | 22.8 MiB | `native/unknown` |
+| [sonobuoy_0.57.6_linux_riscv64.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_linux_riscv64.tar.gz) | 23.4 MiB | `native/linux/riscv64` |
+| [sonobuoy_0.57.6_linux_s390x.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_linux_s390x.tar.gz) | 23.8 MiB | `native/unknown` |
+| [sonobuoy_0.57.6_windows_386.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_windows_386.tar.gz) | 24.0 MiB | `native/win/x64` |
+| [sonobuoy_0.57.6_windows_amd64.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_windows_amd64.tar.gz) | 24.7 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -99,4 +90,4 @@ Install metadata for sonobuoy lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:09:50Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:36:08Z._
