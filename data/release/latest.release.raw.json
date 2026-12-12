@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1016,
       "digest": "sha256:498b375167f324005a46542b2cd7c6ed7ad0862a5a9bd539fc824046fe80ff0c",
-      "download_count": 87,
+      "download_count": 119,
       "created_at": "2026-12-04T10:39:19Z",
       "updated_at": "2026-12-04T10:39:19Z",
       "browser_download_url": "https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_checksums.txt"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 25439705,
       "digest": "sha256:eb770597eb2ea24e3c17f2dce846f7bd3c94e109c5cc180a77b3bfbcbd9d4e3e",
-      "download_count": 1047,
+      "download_count": 1136,
       "created_at": "2026-12-04T10:39:16Z",
       "updated_at": "2026-12-04T10:39:18Z",
       "browser_download_url": "https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_linux_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 23932254,
       "digest": "sha256:d873c48c05d54ede7a70618acf98a62e6ded4e65400e41bc912f8dbd20d8c5dc",
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2026-12-04T10:39:16Z",
       "updated_at": "2026-12-04T10:39:17Z",
       "browser_download_url": "https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_linux_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 23870329,
       "digest": "sha256:5778e292d4d9de5177217ecb8acd8ace002aba3050ad1eeab09ada6214aaef53",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-04T10:39:18Z",
       "updated_at": "2026-12-04T10:39:20Z",
       "browser_download_url": "https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_linux_ppc64le.tar.gz"
