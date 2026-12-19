@@ -24,16 +24,6 @@ Total: **37,461** lines of code across **404** files in the top 5 languages.
 | Sass | 1,284 | 3 | 42 | 7 |
 | Svg | 803 | 8 | 0 | 35 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.9 / 10**
-
-Lowest-scoring checks:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## Source
 
 - **Upstream**: <https://github.com/vmware-tanzu/sonobuoy>
@@ -58,12 +48,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 3 | 1 | 2 | 3 | 5 |
-| last60d | 2026-10-19 | 1 | 4 | 2 | 3 | 4 | 7 |
-| 90d | 2026-09-19 | 1 | 4 | 4 | 3 | 5 | 8 |
-| last180d | 2026-06-21 | 2 | 8 | 7 | 6 | 12 | 14 |
-| 360d | 2025-12-23 | 2 | 10 | 8 | 6 | 13 | 17 |
-| last720d | 2024-12-28 | 3 | 19 | 11 | 17 | 14 | 26 |
+| 30d | 2026-11-19 | 1 | 2 | 1 | 1 | 3 | 5 |
+| last60d | 2026-10-20 | 1 | 4 | 2 | 3 | 4 | 7 |
+| 90d | 2026-09-20 | 1 | 4 | 4 | 3 | 5 | 8 |
+| last180d | 2026-06-22 | 2 | 8 | 7 | 6 | 12 | 14 |
+| 360d | 2025-12-24 | 2 | 10 | 8 | 6 | 13 | 17 |
+| last720d | 2024-12-29 | 3 | 19 | 11 | 17 | 14 | 26 |
 
 ## Release assets
 
@@ -90,4 +80,4 @@ Install metadata for sonobuoy lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:53:07Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:43:52Z._
