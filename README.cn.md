@@ -38,7 +38,7 @@ x install sonobuoy
 
 ## 流行度
 
-- **Star**: 3,053 · **Fork**: 362 · **开放 issue**: 1,045 · **贡献者**: 95
+- **Star**: 3,052 · **Fork**: 362 · **开放 issue**: 1,045 · **贡献者**: 95
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install sonobuoy
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 2 | 1 | 1 | 3 | 5 |
-| last60d | 2026-10-21 | 1 | 4 | 2 | 3 | 4 | 7 |
-| 90d | 2026-09-21 | 1 | 4 | 4 | 3 | 5 | 8 |
-| last180d | 2026-06-23 | 2 | 8 | 7 | 6 | 12 | 12 |
-| 360d | 2025-12-25 | 2 | 10 | 8 | 6 | 13 | 17 |
-| last720d | 2024-12-30 | 3 | 19 | 11 | 17 | 14 | 26 |
+| 30d | 2026-11-21 | 1 | 2 | 1 | 1 | 3 | 5 |
+| last60d | 2026-10-22 | 1 | 4 | 2 | 3 | 4 | 7 |
+| 90d | 2026-09-22 | 1 | 4 | 4 | 3 | 5 | 8 |
+| last180d | 2026-06-24 | 2 | 8 | 7 | 6 | 12 | 12 |
+| 360d | 2025-12-26 | 2 | 10 | 8 | 6 | 13 | 17 |
+| last720d | 2024-12-31 | 3 | 19 | 11 | 17 | 14 | 26 |
 
 ## Release 资产
 
@@ -71,6 +71,16 @@ x install sonobuoy
 | [sonobuoy_0.57.6_windows_386.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_windows_386.tar.gz) | 24.0 MiB | `native/win/x64` |
 | [sonobuoy_0.57.6_windows_amd64.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_windows_amd64.tar.gz) | 24.7 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/sonobuoy) 上共有 **14** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**10** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.57.6` | ✅ latest |
+| Nix unstable | `0.57.6` | ✅ latest |
+| openSUSE Tumbleweed | `0.57.6` | ✅ latest |
+
 ## 改进这些数据
 
 sonobuoy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `sonobuoy` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -80,4 +90,4 @@ sonobuoy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:33:33Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:06:50Z._
