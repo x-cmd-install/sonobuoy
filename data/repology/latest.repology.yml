@@ -1,10 +1,3 @@
-- repo: homebrew
-  srcname: sonobuoy
-  visiblename: sonobuoy
-  version: 0.57.5
-  origversion: null
-  status: newest
-  summary: Kubernetes component that generates reports on cluster conformance
 - repo: aur
   srcname: sonobuoy
   binname: sonobuoy
@@ -21,8 +14,8 @@
   srcname: sonobuoy-bin
   binname: sonobuoy-bin
   visiblename: sonobuoy-bin
-  version: 0.57.5
-  origversion: 0.57.5-1
+  version: 0.57.6
+  origversion: 0.57.6-1
   status: newest
   summary: A diagnostic tool that makes it easier to understand the state of a Kubernetes cluster by running a set of Kubernetes conformance tests in an accessible and non-destructive manner.
   maintainers:
@@ -36,6 +29,13 @@
   origversion: null
   status: outdated
   summary: Sonobuoy is a diagnostic tool to understand the state of a Kubernetes cluster
+- repo: homebrew
+  srcname: sonobuoy
+  visiblename: sonobuoy
+  version: 0.57.6
+  origversion: null
+  status: newest
+  summary: Kubernetes component that generates reports on cluster conformance
 - repo: nix_stable_24_05
   srcname: sonobuoy
   visiblename: sonobuoy
@@ -106,7 +106,7 @@
   visiblename: sonobuoy
   version: 0.57.5
   origversion: null
-  status: newest
+  status: outdated
   summary: Diagnostic tool that makes it easier to understand the state of a Kubernetes cluster
   maintainers:
     - m@cdagostino.io
@@ -117,7 +117,7 @@
 - repo: nix_unstable
   srcname: sonobuoy
   visiblename: sonobuoy
-  version: 0.57.5
+  version: 0.57.6
   origversion: null
   status: newest
   summary: Diagnostic tool that makes it easier to understand the state of a Kubernetes cluster
@@ -162,8 +162,8 @@
     - sonobuoy-fish-completion
     - sonobuoy-zsh-completion
   visiblename: sonobuoy
-  version: 0.57.5
-  origversion: 0.57.5-1.3
+  version: 0.57.6
+  origversion: 0.57.6-1.1
   status: newest
   summary: Conformance test suite for diagnosing a Kubernetes cluster
   licenses:
