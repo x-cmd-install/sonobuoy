@@ -24,6 +24,16 @@ x install sonobuoy
 | Sass | 1,284 | 3 | 42 | 7 |
 | Svg | 803 | 8 | 0 | 35 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **5.9 / 10**
+
+评分最低的几项:
+
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/vmware-tanzu/sonobuoy>
@@ -48,12 +58,12 @@ x install sonobuoy
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 2 | 2 | 1 | 3 | 5 |
-| last60d | 2026-10-23 | 1 | 4 | 3 | 3 | 4 | 7 |
-| 90d | 2026-09-23 | 1 | 4 | 5 | 3 | 5 | 8 |
-| last180d | 2026-06-25 | 2 | 8 | 8 | 6 | 12 | 12 |
-| 360d | 2025-12-27 | 2 | 10 | 9 | 6 | 13 | 17 |
-| last720d | 2025-01-01 | 3 | 19 | 12 | 17 | 14 | 26 |
+| 30d | 2026-11-23 | 1 | 2 | 2 | 1 | 3 | 5 |
+| last60d | 2026-10-24 | 1 | 4 | 3 | 3 | 4 | 7 |
+| 90d | 2026-09-24 | 1 | 4 | 5 | 3 | 4 | 8 |
+| last180d | 2026-06-26 | 2 | 8 | 8 | 6 | 12 | 12 |
+| 360d | 2025-12-28 | 2 | 10 | 9 | 6 | 13 | 17 |
+| last720d | 2025-01-02 | 3 | 19 | 12 | 17 | 14 | 26 |
 
 ## Release 资产
 
@@ -80,4 +90,4 @@ sonobuoy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:29:25Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:34:46Z._
