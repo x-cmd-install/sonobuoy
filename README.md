@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 2 | 2 | 1 | 2 | 5 |
-| last60d | 2026-10-28 | 1 | 3 | 3 | 2 | 4 | 7 |
-| 90d | 2026-09-28 | 1 | 4 | 4 | 3 | 4 | 8 |
-| last180d | 2026-06-30 | 2 | 7 | 8 | 6 | 11 | 12 |
-| 360d | 2026-01-01 | 2 | 10 | 9 | 6 | 13 | 17 |
-| last720d | 2025-01-06 | 3 | 19 | 12 | 17 | 14 | 26 |
+| 30d | 2026-11-28 | 1 | 2 | 2 | 1 | 2 | 1 |
+| last60d | 2026-10-29 | 1 | 3 | 3 | 2 | 3 | 6 |
+| 90d | 2026-09-29 | 1 | 4 | 4 | 3 | 4 | 8 |
+| last180d | 2026-07-01 | 2 | 6 | 8 | 6 | 11 | 9 |
+| 360d | 2026-01-02 | 2 | 10 | 9 | 6 | 13 | 17 |
+| last720d | 2025-01-07 | 3 | 19 | 12 | 17 | 14 | 26 |
 
 ## Release assets
 
@@ -81,16 +81,6 @@ Lowest-scoring checks:
 | [sonobuoy_0.57.6_windows_386.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_windows_386.tar.gz) | 24.0 MiB | `native/win/x64` |
 | [sonobuoy_0.57.6_windows_amd64.tar.gz](https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_windows_amd64.tar.gz) | 24.7 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **16** distros on [repology.org](https://repology.org/project/sonobuoy). **5** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.57.6` | ✅ latest |
-| Nix unstable | `0.57.6` | ✅ latest |
-| openSUSE Tumbleweed | `0.57.6` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for sonobuoy lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sonobuoy` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +90,4 @@ Install metadata for sonobuoy lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:21:49Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:17:02Z._
