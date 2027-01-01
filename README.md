@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,052 · **Forks**: 363 · **Open issues**: 1,045 · **Contributors**: 95
+- **Stars**: 3,051 · **Forks**: 363 · **Open issues**: 1,045 · **Contributors**: 95
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 0 | 2 | 0 | 2 | 1 |
-| last60d | 2026-11-01 | 1 | 3 | 3 | 2 | 3 | 6 |
-| 90d | 2026-10-02 | 1 | 4 | 4 | 3 | 4 | 8 |
-| last180d | 2026-07-04 | 1 | 6 | 8 | 6 | 10 | 9 |
-| 360d | 2026-01-05 | 2 | 9 | 9 | 6 | 13 | 17 |
-| last720d | 2025-01-10 | 3 | 19 | 12 | 17 | 14 | 26 |
+| 30d | 2026-12-02 | 1 | 0 | 2 | 0 | 2 | 1 |
+| last60d | 2026-11-02 | 1 | 3 | 3 | 2 | 3 | 6 |
+| 90d | 2026-10-03 | 1 | 4 | 4 | 3 | 4 | 8 |
+| last180d | 2026-07-05 | 1 | 6 | 8 | 6 | 10 | 9 |
+| 360d | 2026-01-06 | 2 | 9 | 9 | 6 | 13 | 17 |
+| last720d | 2025-01-11 | 3 | 19 | 12 | 17 | 14 | 26 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for sonobuoy lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:07:53Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:32:50Z._
